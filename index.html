@@ -309,6 +309,260 @@
       margin-top: 4px !important;
     }
 
+  
+    /* ===== GALERIA ===== */
+    .galeria {
+      background: #f0ebe0;
+      padding: 70px 20px;
+    }
+
+    .galeria .section-title h2 {
+      color: var(--verde-escuro);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .gallery-item {
+      position: relative;
+      border-radius: 14px;
+      overflow: hidden;
+      aspect-ratio: 4/3;
+      background: #ddd;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+      cursor: pointer;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .gallery-item:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.06);
+    }
+
+    .gallery-item .placeholder {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e8e0d0, #d4cbb8);
+      color: #666;
+      font-size: 0.95rem;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .gallery-item .placeholder span {
+      font-size: 2.2rem;
+      margin-bottom: 8px;
+      opacity: 0.7;
+    }
+
+    /* Lightbox simples */
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.92);
+      z-index: 9999;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .lightbox.active {
+      display: flex;
+    }
+
+    .lightbox img {
+      max-width: 95%;
+      max-height: 90vh;
+      border-radius: 8px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 20px;
+      right: 25px;
+      color: white;
+      font-size: 2.5rem;
+      cursor: pointer;
+      background: none;
+      border: none;
+      line-height: 1;
+    }
+
+  
+    /* ===== GALERIA CARROSSEL (estilo sofistiqué) ===== */
+    .galeria {
+      background: linear-gradient(180deg, #f4f0e6 0%, #ebe5d8 100%);
+      padding: 70px 0 80px;
+      overflow: hidden;
+    }
+
+    .galeria .section-title {
+      padding: 0 20px;
+      margin-bottom: 40px;
+    }
+
+    .galeria .section-title h2 {
+      color: var(--verde-escuro);
+    }
+
+    .carousel-wrapper {
+      position: relative;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 60px;
+    }
+
+    .carousel-track-container {
+      overflow: hidden;
+      border-radius: 18px;
+    }
+
+    .carousel-track {
+      display: flex;
+      transition: transform 0.55s cubic-bezier(0.25, 0.8, 0.25, 1);
+      will-change: transform;
+    }
+
+    .carousel-slide {
+      flex: 0 0 100%;
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 10px 0;
+    }
+
+    .carousel-slide .main-photo {
+      width: 72%;
+      max-width: 780px;
+      aspect-ratio: 16/10;
+      object-fit: cover;
+      border-radius: 16px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.25);
+      z-index: 2;
+      transition: transform 0.4s ease;
+    }
+
+    .carousel-slide .side-photo {
+      position: absolute;
+      width: 28%;
+      max-width: 280px;
+      aspect-ratio: 16/10;
+      object-fit: cover;
+      border-radius: 12px;
+      opacity: 0.55;
+      filter: brightness(0.75);
+      transition: all 0.4s ease;
+      z-index: 1;
+    }
+
+    .carousel-slide .side-photo.left {
+      left: 0;
+      transform: scale(0.88) translateX(-8%);
+    }
+
+    .carousel-slide .side-photo.right {
+      right: 0;
+      transform: scale(0.88) translateX(8%);
+    }
+
+    /* Controles */
+    .carousel-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: rgba(26,46,26,0.85);
+      color: white;
+      border: 2px solid var(--dourado);
+      font-size: 1.5rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 10;
+      transition: all 0.3s ease;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    }
+
+    .carousel-btn:hover {
+      background: var(--verde-medio);
+      transform: translateY(-50%) scale(1.08);
+    }
+
+    .carousel-btn.prev { left: 8px; }
+    .carousel-btn.next { right: 8px; }
+
+    /* Dots */
+    .carousel-dots {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 28px;
+    }
+
+    .carousel-dot {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      background: #bbb;
+      border: none;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .carousel-dot.active {
+      background: var(--dourado);
+      transform: scale(1.25);
+      box-shadow: 0 0 0 3px rgba(201,162,39,0.3);
+    }
+
+    .carousel-counter {
+      text-align: center;
+      margin-top: 14px;
+      font-size: 0.95rem;
+      color: #666;
+      font-weight: 500;
+    }
+
+    /* Responsivo */
+    @media (max-width: 768px) {
+      .carousel-wrapper { padding: 0 48px; }
+      .carousel-slide .main-photo { width: 85%; }
+      .carousel-slide .side-photo { display: none; }
+      .carousel-btn { width: 42px; height: 42px; font-size: 1.3rem; }
+    }
+
+    @media (max-width: 480px) {
+      .carousel-wrapper { padding: 0 42px; }
+      .carousel-slide .main-photo { width: 100%; border-radius: 12px; }
+    }
+
   </style>
 </head>
 <body>
@@ -368,7 +622,8 @@
     </div>
   </section>
 
-  <!-- MAPA COM DEMARCAÇÃO -->
+
+<!-- MAPA COM DEMARCAÇÃO -->
   <section class="mapa-section">
     <div class="container">
       <div class="section-title">
@@ -410,6 +665,125 @@
     <p>Fazenda à Venda • 98 hectares • 18 km de Grajaú – Maranhão</p>
     <p style="margin-top:6px;">Documentação regularizada • <a href="https://wa.me/5599991026112">Fale conosco</a></p>
   </footer>
+
+
+
+  <script>
+    // =====================================================
+    //  CONFIGURAÇÃO DA GALERIA
+    //  Coloque todas as fotos dentro da pasta:  /galeria/
+    //  Depois liste os nomes dos arquivos abaixo:
+    // =====================================================
+    const fotosGaleria = [
+      // Exemplos (apague e coloque os nomes reais das suas fotos):
+      "foto1.jpg",
+      "foto2.jpg",
+      "foto3.jpg",
+      "foto4.jpg",
+      "foto5.jpg",
+      "foto6.jpg"
+      // Adicione quantas quiser...
+    ];
+
+    // Caminho da pasta (pode ser relativo)
+    const pastaGaleria = "galeria/";
+
+    // =====================================================
+    //  CÓDIGO DO CARROSSEL (não precisa mexer)
+    // =====================================================
+    let currentIndex = 0;
+    const track = document.getElementById("carouselTrack");
+    const dotsContainer = document.getElementById("carouselDots");
+    const counter = document.getElementById("carouselCounter");
+
+    function criarSlides() {
+      if (!fotosGaleria || fotosGaleria.length === 0) {
+        track.innerHTML = `
+          <div class="carousel-slide">
+            <div style="padding:60px 20px;text-align:center;color:#666;">
+              <div style="font-size:3rem;margin-bottom:12px;">📷</div>
+              <p>Nenhuma foto encontrada.<br>
+              Coloque as imagens na pasta <strong>galeria/</strong><br>
+              e liste os nomes no arquivo HTML.</p>
+            </div>
+          </div>`;
+        return;
+      }
+
+      track.innerHTML = "";
+      dotsContainer.innerHTML = "";
+
+      fotosGaleria.forEach((foto, i) => {
+        const prev = fotosGaleria[(i - 1 + fotosGaleria.length) % fotosGaleria.length];
+        const next = fotosGaleria[(i + 1) % fotosGaleria.length];
+
+        const slide = document.createElement("div");
+        slide.className = "carousel-slide";
+        slide.innerHTML = `
+          <img class="side-photo left" src="${pastaGaleria}${prev}" alt="Foto anterior" loading="lazy">
+          <img class="main-photo" src="${pastaGaleria}${foto}" alt="Foto ${i+1} da fazenda" loading="lazy">
+          <img class="side-photo right" src="${pastaGaleria}${next}" alt="Próxima foto" loading="lazy">
+        `;
+        track.appendChild(slide);
+
+        // Dot
+        const dot = document.createElement("button");
+        dot.className = "carousel-dot" + (i === 0 ? " active" : "");
+        dot.setAttribute("aria-label", `Ir para foto ${i+1}`);
+        dot.onclick = () => goToSlide(i);
+        dotsContainer.appendChild(dot);
+      });
+
+      updateCarousel();
+    }
+
+    function updateCarousel() {
+      track.style.transform = `translateX(-${currentIndex * 100}%)`;
+
+      // Atualiza dots
+      document.querySelectorAll(".carousel-dot").forEach((dot, i) => {
+        dot.classList.toggle("active", i === currentIndex);
+      });
+
+      // Contador
+      if (fotosGaleria.length > 0) {
+        counter.textContent = `${currentIndex + 1} / ${fotosGaleria.length}`;
+      }
+    }
+
+    function moveCarousel(direction) {
+      if (fotosGaleria.length === 0) return;
+      currentIndex = (currentIndex + direction + fotosGaleria.length) % fotosGaleria.length;
+      updateCarousel();
+    }
+
+    function goToSlide(index) {
+      currentIndex = index;
+      updateCarousel();
+    }
+
+    // Swipe em mobile
+    let startX = 0;
+    track.addEventListener("touchstart", e => {
+      startX = e.touches[0].clientX;
+    }, {passive: true});
+
+    track.addEventListener("touchend", e => {
+      const diff = startX - e.changedTouches[0].clientX;
+      if (Math.abs(diff) > 50) {
+        moveCarousel(diff > 0 ? 1 : -1);
+      }
+    }, {passive: true});
+
+    // Teclado
+    document.addEventListener("keydown", e => {
+      if (e.key === "ArrowLeft") moveCarousel(-1);
+      if (e.key === "ArrowRight") moveCarousel(1);
+    });
+
+    // Inicializa
+    criarSlides();
+  </script>
 
 </body>
 </html>
