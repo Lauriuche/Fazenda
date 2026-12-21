@@ -4,7 +4,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Fazenda à Venda | 98 Hectares - Grajaú/MA</title>
-  <meta name="description" content="Excelente oportunidade de investimento rural em Grajaú-MA. Fazenda de 98 hectares a 18 km de Grajaú - Maranhão. Documentação regularizada.">
+  <meta name="description" content="Excelente oportunidade de investimento rural em Grajaú-MA. Fazenda de 98 hectares a 18 km de Grajaú. Documentação regularizada.">
+  
+  <!-- Google Analytics 4 (GA4) -->
+  <!-- Substitua G-XXXXXXXXXX pelo seu Measurement ID -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+  <!-- Fim Google Analytics -->
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -42,19 +54,11 @@
       padding: 50px 20px 60px;
     }
 
-    .hero-content { 
-      max-width: 880px; 
+    .hero-content {
+      max-width: 880px;
       display: flex;
       flex-direction: column;
       align-items: center;
-    }
-
-    .badge-area {
-      margin-bottom: 28px;
-    }
-
-    .btn-whatsapp {
-      margin-top: 0;
     }
 
     .hero h1 {
@@ -85,7 +89,7 @@
       border: 1px solid rgba(201,162,39,0.55);
       border-radius: 16px;
       padding: 16px 30px;
-      margin-bottom: 34px;
+      margin-bottom: 28px;
     }
 
     .badge-area .num {
@@ -193,127 +197,7 @@
       line-height: 1.5;
     }
 
-    /* MAPA / LOCALIZAÇÃO */
-    .mapa-section {
-      background: var(--verde-escuro);
-      color: white;
-      padding: 70px 20px;
-    }
-
-    .mapa-section .section-title h2 { color: white; }
-    .mapa-section .section-title p { color: rgba(255,255,255,0.8); }
-
-    .mapa-wrapper {
-      max-width: 920px;
-      margin: 0 auto;
-      border-radius: 16px;
-      overflow: hidden;
-      box-shadow: 0 20px 50px rgba(0,0,0,0.35);
-      border: 3px solid rgba(201,162,39,0.45);
-      background: #111;
-    }
-
-    .mapa-wrapper img {
-      width: 100%;
-      height: auto;
-      display: block;
-      vertical-align: middle;
-    }
-
-    .loc-info {
-      text-align: center;
-      margin-top: 32px;
-      max-width: 700px;
-      margin-left: auto;
-      margin-right: auto;
-    }
-
-    .loc-info strong {
-      color: var(--dourado);
-      font-size: 1.25rem;
-      display: block;
-      margin-bottom: 6px;
-    }
-
-    .loc-info p {
-      opacity: 0.9;
-      font-size: 1.05rem;
-      margin-bottom: 8px;
-    }
-
-    .pluscode {
-      display: inline-block;
-      background: rgba(201,162,39,0.15);
-      border: 1px solid rgba(201,162,39,0.45);
-      color: var(--dourado-claro);
-      padding: 6px 16px;
-      border-radius: 8px;
-      font-size: 0.95rem;
-      font-weight: 600;
-      margin: 12px 0 8px;
-      letter-spacing: 0.5px;
-    }
-
-    /* CTA */
-    .cta-final {
-      background: linear-gradient(135deg, #1a2e1a, #2d4a2d);
-      color: white;
-      text-align: center;
-      padding: 65px 20px;
-    }
-
-    .cta-final h2 { font-size: 1.9rem; margin-bottom: 10px; }
-    .cta-final p { opacity: 0.9; margin-bottom: 26px; font-size: 1.1rem; }
-
-    .doc-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      background: rgba(201,162,39,0.15);
-      border: 1px solid var(--dourado);
-      color: var(--dourado-claro);
-      padding: 10px 22px;
-      border-radius: 50px;
-      font-weight: 600;
-      font-size: 0.95rem;
-      margin-bottom: 28px;
-    }
-
-    /* FOOTER */
-    footer {
-      background: #111;
-      color: #aaa;
-      text-align: center;
-      padding: 26px 20px;
-      font-size: 0.9rem;
-    }
-    footer a { color: var(--dourado); text-decoration: none; }
-
-    @media (max-width: 600px) {
-      .badge-area { padding: 14px 22px; }
-      .badge-area .num { font-size: 2.3rem; }
-      .mapa-wrapper { border-width: 2px; }
-    }
-  
-    /* Forçar empilhamento vertical no Hero */
-    .hero-content {
-      display: flex !important;
-      flex-direction: column !important;
-      align-items: center !important;
-    }
-    .badge-area {
-      display: inline-flex !important;
-      margin-bottom: 28px !important;
-    }
-    .hero .btn-whatsapp {
-      margin-top: 4px !important;
-    }
-
-  
-
-
-  
-/* ===== GALERIA COVER FLOW / STACKED ===== */
+    /* ===== GALERIA COVER FLOW ===== */
     .galeria {
       background: linear-gradient(180deg, #f7f4ec 0%, #efe9dc 100%);
       padding: 70px 0 80px;
@@ -324,16 +208,6 @@
       text-align: center;
       margin-bottom: 30px;
       padding: 0 20px;
-    }
-
-    .galeria .section-title h2 {
-      color: var(--verde-escuro);
-      font-size: 2rem;
-      margin-bottom: 8px;
-    }
-
-    .galeria .section-title p {
-      color: #666;
     }
 
     .carousel-container {
@@ -348,9 +222,7 @@
     }
 
     @media (min-width: 640px) {
-      .carousel-container {
-        height: 500px;
-      }
+      .carousel-container { height: 500px; }
     }
 
     .carousel-card {
@@ -384,7 +256,6 @@
       }
     }
 
-    /* Controles */
     .carousel-controls {
       display: flex;
       align-items: center;
@@ -412,10 +283,6 @@
       background: #f8f5eb;
       box-shadow: 0 6px 16px rgba(0,0,0,0.12);
       transform: scale(1.05);
-    }
-
-    .carousel-btn-cover:active {
-      transform: scale(0.95);
     }
 
     .carousel-dots {
@@ -452,6 +319,104 @@
       min-height: 1.4em;
     }
 
+    /* MAPA */
+    .mapa-section {
+      background: var(--verde-escuro);
+      color: white;
+      padding: 70px 20px;
+    }
+
+    .mapa-section .section-title h2 { color: white; }
+    .mapa-section .section-title p { color: rgba(255,255,255,0.8); }
+
+    .mapa-wrapper {
+      max-width: 920px;
+      margin: 0 auto;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.35);
+      border: 3px solid rgba(201,162,39,0.45);
+      background: #111;
+    }
+
+    .mapa-wrapper img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .loc-info {
+      text-align: center;
+      margin-top: 32px;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .loc-info strong {
+      color: var(--dourado);
+      font-size: 1.25rem;
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    .pluscode {
+      display: inline-block;
+      background: rgba(201,162,39,0.15);
+      border: 1px solid rgba(201,162,39,0.45);
+      color: var(--dourado-claro);
+      padding: 6px 16px;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      margin: 12px 0 8px;
+      letter-spacing: 0.5px;
+    }
+
+    .loc-info p {
+      opacity: 0.9;
+      font-size: 1.05rem;
+      margin-bottom: 8px;
+    }
+
+    /* CTA */
+    .cta-final {
+      background: linear-gradient(135deg, #1a2e1a, #2d4a2d);
+      color: white;
+      text-align: center;
+      padding: 65px 20px;
+    }
+
+    .cta-final h2 { font-size: 1.9rem; margin-bottom: 10px; }
+    .cta-final p { opacity: 0.9; margin-bottom: 26px; font-size: 1.1rem; }
+
+    .doc-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(201,162,39,0.15);
+      border: 1px solid var(--dourado);
+      color: var(--dourado-claro);
+      padding: 10px 22px;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      margin-bottom: 28px;
+    }
+
+    footer {
+      background: #111;
+      color: #aaa;
+      text-align: center;
+      padding: 26px 20px;
+      font-size: 0.9rem;
+    }
+    footer a { color: var(--dourado); text-decoration: none; }
+
+    @media (max-width: 600px) {
+      .badge-area { padding: 14px 22px; }
+      .badge-area .num { font-size: 2.3rem; }
+    }
   </style>
 </head>
 <body>
@@ -471,7 +436,8 @@
       </div>
 
       <a href="https://wa.me/5599991026112?text=Olá!%20Tenho%20interesse%20na%20fazenda%20de%2098%20hectares%20a%2018%20km%20de%20Grajaú." 
-         class="btn-whatsapp" target="_blank" rel="noopener">
+         class="btn-whatsapp" target="_blank" rel="noopener"
+         onclick="gtag('event', 'click_whatsapp', {'event_category': 'contato', 'event_label': 'hero'});">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
         Falar no WhatsApp
       </a>
@@ -511,8 +477,6 @@
     </div>
   </section>
 
-
-
   <!-- GALERIA COVER FLOW -->
   <section class="galeria">
     <div class="section-title">
@@ -520,7 +484,7 @@
       <p>Conheça a propriedade</p>
     </div>
 
-    <div class="w-full max-w-5xl mx-auto flex flex-col items-center px-4">
+    <div style="max-width: 1000px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; padding: 0 16px;">
       <div id="carousel" class="carousel-container">
         <!-- cards gerados via JS -->
       </div>
@@ -531,21 +495,18 @@
             <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/>
           </svg>
         </button>
-
         <div id="dots" class="carousel-dots"></div>
-
         <button id="nextBtn" class="carousel-btn-cover" aria-label="Próximo">
           <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
           </svg>
         </button>
       </div>
-
       <p id="caption" class="carousel-caption"></p>
     </div>
   </section>
 
-<!-- MAPA COM DEMARCAÇÃO -->
+  <!-- MAPA -->
   <section class="mapa-section">
     <div class="container">
       <div class="section-title">
@@ -562,8 +523,10 @@
         <div class="pluscode">3QM4+43V</div>
         <p>Acesso por via vicinal. Região com vegetação e potencial hídrico.</p>
         <p style="margin-top: 22px;">
-          <a href="https://wa.me/5599991026112?text=Olá!%20Quero%20agendar%20uma%20visita%20à%20fazenda%20de%2098%20hectares%20(18%20km%20de%20Grajaú)." 
-             class="btn-whatsapp" target="_blank" rel="noopener" style="font-size: 1rem; padding: 14px 26px;">
+          <a href="https://wa.me/5599991026112?text=Olá!%20Quero%20agendar%20uma%20visita%20à%20fazenda%20de%2098%20hectares." 
+             class="btn-whatsapp" target="_blank" rel="noopener"
+             onclick="gtag('event', 'click_whatsapp', {'event_category': 'contato', 'event_label': 'mapa'});"
+             style="font-size: 1rem; padding: 14px 26px;">
             Agendar Visita
           </a>
         </p>
@@ -577,7 +540,8 @@
     <h2>Interessado nesta oportunidade?</h2>
     <p>Entre em contato agora e agende uma visita.</p>
     <a href="https://wa.me/5599991026112?text=Olá!%20Tenho%20interesse%20na%20fazenda%20de%2098%20hectares%20a%2018%20km%20de%20Grajaú." 
-       class="btn-whatsapp" target="_blank" rel="noopener">
+       class="btn-whatsapp" target="_blank" rel="noopener"
+       onclick="gtag('event', 'click_whatsapp', {'event_category': 'contato', 'event_label': 'cta_final'});">
       <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
       99 9 9102-6112
     </a>
@@ -588,25 +552,21 @@
     <p style="margin-top:6px;">Documentação regularizada • <a href="https://wa.me/5599991026112">Fale conosco</a></p>
   </footer>
 
-
-
   <script>
     // =====================================================
     //  CONFIGURAÇÃO DA GALERIA
     //  Coloque as fotos na pasta "galeria/" e liste aqui:
     // =====================================================
     const items = [
-      // Exemplos – substitua pelos nomes reais das suas fotos
       { src: "galeria/foto1.jpg", title: "Vista da área" },
       { src: "galeria/foto2.jpg", title: "Área produtiva" },
       { src: "galeria/foto3.jpg", title: "Mapa & Delimitação — 98 ha" },
       { src: "galeria/foto4.jpg", title: "Vegetação e recursos naturais" },
       { src: "galeria/foto5.jpg", title: "Acesso pela via vicinal" }
-      // Adicione quantas quiser...
     ];
 
     // =====================================================
-    //  CÓDIGO DO COVER FLOW (não precisa mexer)
+    //  COVER FLOW
     // =====================================================
     const carousel = document.getElementById("carousel");
     const dotsContainer = document.getElementById("dots");
@@ -616,7 +576,6 @@
 
     let activeIndex = Math.floor(items.length / 2);
 
-    // Criar cards e indicadores
     const cards = items.map((item, i) => {
       const card = document.createElement("div");
       card.className = "carousel-card";
@@ -635,7 +594,6 @@
         updateCarousel();
       });
       dotsContainer.appendChild(dot);
-
       return card;
     });
 
@@ -720,7 +678,5 @@
     window.addEventListener("resize", updateCarousel);
     updateCarousel();
   </script>
-
-
 </body>
 </html>
